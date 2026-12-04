@@ -14,9 +14,12 @@ But if you've just run some automated tooling, found something trivial then reac
 
 # Reporting
 
-For Tamanu, [use its github security vulnerability disclosure page](https://github.com/beyondessential/tamanu/security/advisories/new).
+For any BES software, including Tamanu and Tupaia, [use this repository's private vulnerability reporting page](https://github.com/beyondessential/security/security/advisories/new).
+Name the affected product and repository in the title or description, and write the description using the [advisory template](ADVISORY_TEMPLATE.md).
 
-For all other reports, or if you're not sure, email [security@bes.au](mailto:security@bes.au).
+If you can't use GitHub, or you're not sure, email [security@bes.au](mailto:security@bes.au).
+
+Please don't open a public issue or pull request describing a vulnerability, and don't use the security advisory pages of our other repositories: they are switched off.
 
 You may also wish to consult [our security.txt file](https://bes.au/.well-known/security.txt).
 
@@ -35,6 +38,13 @@ You may be looking for:
 Report security bugs in third-party modules to the person or team maintaining the module.
 For Node.js projects, you can also report a vulnerability through the [npm contact form](https://www.npmjs.com/support) by selecting "I'm reporting a security vulnerability".
 
+# Published advisories
+
+Our published advisories are listed on [this repository's advisories page](https://github.com/beyondessential/security/security/advisories).
+Each states which product it concerns, and the identifier it was previously published under where it first appeared on another repository.
+
 # Acknowledgments
+
+Reporters of published advisories are credited on the advisory itself.
 
 - (2025-02-10) Omri — A DNS configuration issue
