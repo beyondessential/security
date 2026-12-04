@@ -37,6 +37,10 @@ Each states which product it concerns, and the identifier it was previously publ
 
 # Acknowledgments
 
-Reporters of published advisories are credited on the advisory itself.
+Reporters of published advisories are credited on the advisory itself, and also here.
 
 - (2025-02-10) Omri — A DNS configuration issue
+- (2026-06-25) Santoshkumarpuppala — GHSA-rp3p-4hqf-7jfx
+- (2026-08-14) Santoshkumarpuppala — GHSA-chj9-6xpr-rq27
+- (2026-11-11) nikhilagrawalsf — GHSA-xj2j-w3xg-j6cg
+- (2026-11-13) salihedneer21 — GHSA-8p59-6789-7mjq, GHSA-qqh7-9rjv-4vqv, GHSA-xc4q-52qx-x524, GHSA-68j3-rf4p-vmwg, GHSA-5h83-c5cp-gfv8, GHSA-27fx-x3pj-hqrq, GHSA-86mc-85x7-h28m, GHSA-c5xf-64gq-946h, GHSA-vhh8-677h-g3jw, GHSA-h6gq-m9q9-vgfp, GHSA-xj2j-w3xg-j6cg
