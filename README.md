@@ -4,14 +4,6 @@ We appreciate your efforts to responsibly disclose your findings, and will make 
 
 BES does not operate a bug bounty program.
 
-## Beg bounties
-
-[Beg bounties](https://www.troyhunt.com/beg-bounties/) will not be accepted either.
-
-By all means, if you find an *actual* security vulnerability then contact us and tell us what it is.
-If you find something awesome then we'd love to send you some stickers.
-But if you've just run some automated tooling, found something trivial then reached out with the expectation of cashing in, you're going to be disappointed.
-
 # Reporting
 
 For any BES software, including Tamanu and Tupaia, [use this repository's private vulnerability reporting page](https://github.com/beyondessential/security/security/advisories/new).
